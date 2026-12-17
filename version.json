@@ -1,6 +1,6 @@
 {
-  "version": "1.7",
-  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v1.7.apk",
-  "note": "修复原生插件调用方式（nativePromise），彻底解决连接失败",
-  "updated": "2026-12-17"
+  "version": "3.0",
+  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v3.0.apk",
+  "note": "内置离线语音识别（sherpa-onnx 流式），跟读自动评分、名著逐词标色；修复闯关答错可改答案",
+  "updated": "2026-12-18"
 }
