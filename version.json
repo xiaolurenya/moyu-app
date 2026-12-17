@@ -1,6 +1,6 @@
 {
-  "version": "1.4",
-  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v1.4.apk",
-  "note": "修复登录设置密码失败；密码改为任意长度（1-32位）；修复桌面图标",
+  "version": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v1.6.apk",
+  "note": "修复 Capacitor 6 插件注册导致的连接失败；恢复朗读名著入口；密码改任意长度",
   "updated": "2026-12-17"
 }
