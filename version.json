@@ -1,6 +1,6 @@
 {
   "version": "1.2",
   "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v1.2.apk",
-  "note": "新增自动更新功能；修复桌面图标和连接卡住问题",
+  "note": "修复连接失败与桌面图标；新增自动更新；正式签名 xiaoluren",
   "updated": "2026-12-17"
 }
