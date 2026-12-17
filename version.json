@@ -1,6 +1,6 @@
 {
-  "version": "1.6",
-  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v1.6.apk",
-  "note": "修复 Capacitor 6 插件注册导致的连接失败；恢复朗读名著入口；密码改任意长度",
+  "version": "1.7",
+  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v1.7.apk",
+  "note": "修复原生插件调用方式（nativePromise），彻底解决连接失败",
   "updated": "2026-12-17"
 }
