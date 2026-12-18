@@ -1,6 +1,6 @@
 {
-  "version": "3.1",
-  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v3.1.apk",
-  "note": "修复离线识别卡在正在听（超时立即计时，不等模型加载）",
+  "version": "3.2",
+  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v3.2.apk",
+  "note": "修复跟读评分后闪退（ASR 线程竞态）",
   "updated": "2026-12-18"
 }
