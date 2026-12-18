@@ -1,6 +1,6 @@
 {
-  "version": "3.2",
-  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v3.2.apk",
-  "note": "修复跟读评分后闪退（ASR 线程竞态）",
+  "version": "3.3",
+  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v3.3.apk",
+  "note": "修复跟读评分后闪退（共享识别器 + 线程等待 + 崩溃日志收集）",
   "updated": "2026-12-18"
 }
