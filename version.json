@@ -1,6 +1,6 @@
 {
-  "version": "3.3",
-  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v3.3.apk",
-  "note": "修复跟读评分后闪退（共享识别器 + 线程等待 + 崩溃日志收集）",
-  "updated": "2026-12-18"
+  "version": "3.4",
+  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v3.4.apk",
+  "note": "稳定版：移除离线识别，恢复录音回放，修复闪退",
+  "updated": "2026-12-19"
 }
