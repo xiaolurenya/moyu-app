@@ -1,6 +1,6 @@
 {
-  "version": "3.4",
-  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v3.4.apk",
-  "note": "稳定版：移除离线识别，恢复录音回放，修复闪退",
+  "version": "3.5",
+  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v3.5.apk",
+  "note": "修复朗读名著点击停止无反应",
   "updated": "2026-12-19"
 }
