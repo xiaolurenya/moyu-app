@@ -1,6 +1,6 @@
 {
   "version": "3.5",
-  "apkUrl": "https://raw.githubusercontent.com/xiaolurenya/moyu-app/main/kaikouxue-v3.5.apk",
+  "apkUrl": "https://github.com/xiaolurenya/moyu-app/releases/download/v3.5/kaikouxue-v3.5.apk",
   "note": "修复朗读名著点击停止无反应",
   "updated": "2026-12-19"
 }
