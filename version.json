@@ -1,6 +1,8 @@
 {
-  "version": "3.5",
-  "apkUrl": "https://github.com/xiaolurenya/moyu-app/releases/download/v3.5/kaikouxue-v3.5.apk",
-  "note": "修复朗读名著点击停止无反应",
-  "updated": "2026-12-19"
+  "version": "4.0",
+  "apkUrl": "https://github.com/xiaolurenya/moyu-app/releases/download/v4.0/kaikouxue-v4.0.apk",
+  "note": "正式版：取消原生麦克风自检入口，录音链路保留；对应服务端 v1.4.0",
+  "sha256": "3b411ca3a6bdf2e64bbc90698e3aa4af590af6e011a5ff64197dbcc721e6f334",
+  "serverVersion": "1.4.0",
+  "updated": "2026-12-27"
 }
