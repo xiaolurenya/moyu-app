@@ -1,6 +1,6 @@
 services:
   kaikouxue:
-    image: xiaoluya/kaikouxue:1.5.1
+    image: xiaoluya/kaikouxue:1.5.2
     container_name: kaikouxue
     restart: unless-stopped
     ports:
