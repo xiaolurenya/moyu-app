@@ -1,0 +1,24 @@
+services:
+  kaikouxue:
+    image: xiaoluya/kaikouxue:1.5.1
+    container_name: kaikouxue
+    restart: unless-stopped
+    ports:
+      - "18090:8080"    # HTTP
+      - "18443:18443"   # HTTPS（麦克风/跟读需要，证书首启自签生成）
+    volumes:
+      - ./data:/data    # 全部数据：账号/学习记录/词表/证书/ASR模型，升级不丢
+    environment:
+      TZ: Asia/Shanghai
+      PORT: "8080"
+      HTTPS_PORT: "18443"
+      DATA_DIR: /data
+      WEB_DIR: /app/web
+      WORDLIST_DIR: /data/wordlists
+      ECDICT_CSV: /data/ecdict.csv
+      PRIVATE_DIR: /data/private
+      WEB_DATA_DIR: /data/web-data
+      CERT_DIR: /data/cert
+      # 首次管理员密码（仅全新安装生效，首登强制改密；升级不覆盖）
+      # 不设则首次打开网页时在页面上设置管理员密码
+      INITIAL_ADMIN_PIN: "请改成你的管理员密码"
